@@ -95,7 +95,7 @@ The initial implementation uses the **Offenso Cybersecurity Handbook** as its so
 ## 📂 Project Structure
 
 ```text
-cybersecurity-rag-assistant/
+RAG/
 │
 ├── data/
 │   └── .gitkeep
@@ -137,9 +137,9 @@ Make sure you have installed:
 ### 2. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/cybersecurity-rag-assistant.git
+git clone https://github.com/Jibinmv/cybersecurity-rag-assistant.git
 
-cd cybersecurity-rag-assistant
+cd RAG
 ```
 
 ### 3. Create a virtual environment
